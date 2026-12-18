@@ -73,14 +73,14 @@ public class Filosof extends Thread {
             Thread.sleep(500 + rnd.nextInt(501));
         }
         System.out.println("Filòsof: " + getName() + " menja");
-        Thread.sleep(1000 + rnd.nextInt(1001)); // entre 1 i 2 s
+        Thread.sleep(1000 + rnd.nextInt(1001));
         dixarForquilles();
         System.out.println("Filòsof: " + getName() + " ha acabat de menjar");
     }
 
     private void pensar() throws InterruptedException {
         System.out.println("Filòsof: " + getName() + " pensant");
-        Thread.sleep(1000 + rnd.nextInt(1001)); // entre 1 i 2 s
+        Thread.sleep(1000 + rnd.nextInt(1001));
     }
 
     @Override
